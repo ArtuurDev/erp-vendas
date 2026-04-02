@@ -1,0 +1,92 @@
+nav {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(36, 163, 36);
+  align-items: center;
+  padding-inline: 10px;
+  margin-bottom: 50px;
+}
+
+ul {
+  display: flex;
+  gap: 16px;
+  list-style-type: none;
+}
+
+ul a {
+  color: aliceblue;
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+}
+
+main #form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 200px;
+  align-items: center;
+  justify-content: center;
+}
+
+main section form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 600px;
+}
+
+main section input {
+  padding: 6px;
+  border-radius: 5px;
+  border-color: #007bff;
+  outline: none;
+}
+main section textarea {
+  padding: 6px;
+  border-radius: 5px;
+  border-color: #007bff;
+  outline: none;
+}
+
+label {
+  font-weight: bold;
+}
+
+button {
+  background-color:  rgb(36, 163, 36);
+  padding: 10px;
+  border-radius: 10px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover { 
+  transform: scale(1.05); transition: 0.1s; 
+}
+
+#tabela-precos {
+  width: 100%;               /* Faz a tabela ocupar toda a largura */
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+}
+
+#tabela-precos thead th {
+  background-color: #4CAF50; /* O tom de verde da imagem */
+  color: white;              /* Texto branco */
+  text-align: left;
+  padding: 12px;
+}
+
+#tabela-precos td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd; /* Linha fina cinza entre os itens */
+  color: #333;
+}
+
+#tabela-precos tbody tr:hover {
+  background-color: #f5f5f5;
+}
